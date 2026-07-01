@@ -32,3 +32,4 @@ if prompt:
         st.session_state['message'].append({"role":"assistant","content":response['message']['content']})
 
         st.chat_message("assistant").markdown(response['message']['content'])
+# 聊天机器人主文件
